@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+openai
+z3-solver
+python-dotenv
+vllm
+numpy<2.0.0

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Environment & secrets
+.env
+.env.*
+
+# Large LoRA model weights & binaries (distributed via GitHub Release v1.0.0)
+*.safetensors
+*.bin
+PromptSquad_LoRA_Models/models/*/tokenizer.json
+
+# OS / IDE / temp archives
+.DS_Store
+.vscode/
+.idea/
+*.tar.gz
